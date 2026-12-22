@@ -1,0 +1,27 @@
+{
+    "Salutation":"Mr",
+    "Full name": "Aritra Bhattacharya",
+    "First name": "Aritra",
+    "Last name": "Bhattacharya",
+    "Location": "Hyderabad",
+    "Total experience": "2.5",
+    "Expected salary": "14",
+    "Salary": "9.1",
+    "Mobile": "8894439476",
+    "Email": "aritra20192020@gmail.com",
+    "Notice period": "30",
+    "Skills": [
+"full stack developer","frontend developer","backend developer","ui/ux","ai integration"
+],
+    "Date of birth": "01/02/2003",
+    "Gender": "Male",
+    "Preferred work location": [
+    "Hyderabad",
+    "Bangalore",
+    "Kolkata",
+    "Noida",
+    "Delhi",
+    "Gurugram",
+    "Pune"
+  ]
+}
