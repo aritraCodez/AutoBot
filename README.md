@@ -75,4 +75,5 @@ If you would like to apply filters to search for the jobs run:
 python -m jab --email your-email@gmail.com --apply --filters
 ```
 follow along the prompts to put in your password and select the filters you would like to apply.
+The experience filter accepts decimal years and rounds up to the next whole-year option (for example, `2.5` or `2.9` selects `3`).
 
